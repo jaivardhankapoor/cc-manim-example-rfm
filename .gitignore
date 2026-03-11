@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+media/
+output/scenes/
+output/manim_media/
+output/timings.json
+uv.lock
+*.DS_Store
